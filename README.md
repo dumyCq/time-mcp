@@ -2,6 +2,10 @@
 
 This is the MCP (Model Context Protocol) Time Server, extracted from the official [modelcontextprotocol/servers](https://github.com/modelcontextprotocol/servers) repository.
 
+<a href="https://glama.ai/mcp/servers/@dumyCq/time-mcp">
+  <img width="380" height="200" src="https://glama.ai/mcp/servers/@dumyCq/time-mcp/badge" alt="Time Server MCP server" />
+</a>
+
 ## Source
 
 This server was originally located at:
